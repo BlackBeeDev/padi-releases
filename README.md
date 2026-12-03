@@ -16,7 +16,7 @@ screen, ask a question out loud, and Padi answers out loud.
 - About 1 GB of free disk space
 - A microphone and speakers or headphones
 - An **OpenAI** or **Claude** API key (Padi can also run fully offline with
-  Ollama; ask Kanu if you want that)
+  Ollama; ask whoever shared padi with you)
 
 ## Install
 
@@ -69,5 +69,5 @@ Windows Settings > Apps > Installed apps > padi > Uninstall.
 
 ## Feedback
 
-Tell Kanu what Padi got right, what it got wrong, and anything that felt
+Tell whoever shared padi with you what it got right, what it got wrong, and anything that felt
 slow or confusing.
